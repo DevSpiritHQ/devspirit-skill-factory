@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+*.log
+.env
+.env.*
+!.env.example
+context-audit.json
+context-audit.md
+**/context-audit.json
+**/context-audit.md
+.DS_Store
